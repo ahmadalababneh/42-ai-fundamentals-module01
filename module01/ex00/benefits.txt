@@ -1,0 +1,7 @@
+
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Available to employees of private companies with at least 10 employees who move for work reasons. The company has 40 employees and is relocating its headquarters to another planet. The application must be submitted before paying any moving costs. | §1 |
+| Towel Grant (Interplanetary Settling-in Grant) | Galactic Mobility Office | The household must move its main residence to another planet, have an annual household income below €60,000, and submit the application within 3 months of moving in. Eligibility depends on meeting the income condition. | §4 |
+| Moving Costs Deduction | Galactic Tax Administration | Available to employees who move because their workplace changes. The employee must choose to deduct actual expenses instead of the standard 10% allowance and keep all receipts. This option is worthwhile only if actual expenses exceed the 10% allowance. | §5 |
+| Employer Contribution | Employer | Employees affected by a relocation or transfer of headquarters may receive financial assistance depending on the applicable company or collective agreement. The employee should check the conditions with the Human Resources department. | §6 |
